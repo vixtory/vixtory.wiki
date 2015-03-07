@@ -2,7 +2,7 @@
 
 ### 17-18.9.2010 International Workshop on Requirements Analysis, Middlesex University, London
 
-Towards Lightweight Requirements Documentation, Journal of Software Engineering and Applications, Vol 3, Number 9 (Sep. 2010)
+[Towards Lightweight Requirements Documentation](http://www.scirp.org/Journal/Home.aspx?IssueID=409&JournalID=45), Journal of Software Engineering and Applications, Vol 3, Number 9 (Sep. 2010)
 
 Abstract. Most requirements management processes and associated tools are designed for document-driven software development and are unlikely to be adopted for the needs of an agile software development team. We discuss how and what can make the traditional requirements documentation a lightweight process, and suitable for user requirements elicitation and analysis. We propose a reference model for requirements analysis and documentation and suggest what kind of requirements management tools are needed to support an agile software process. The approach and the reference model are demonstrated in Vixtory, a tool for requirements lightweight documentation in agile web application development.
 
