@@ -1,1 +1,3 @@
-Welcome to the vixtory wiki!
+Contents:
+
+* [Research]
