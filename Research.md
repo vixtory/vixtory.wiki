@@ -8,7 +8,7 @@ Abstract. Most requirements management processes and associated tools are design
 
 ### 25-26.9.2008 BIR2008 conference, Poland
 
-AgileTool - Managing requirements in Agile WWW projects
+[AgileTool - Managing requirements in Agile WWW projects](http://www.cs.uta.fi/%7Etp/pub/bir-agiletool.pdf)
 
 Abstract. Active user involvement and customer collaboration are essential yet hard to achieve in software development projects. Therefore, tools that effectively support communication and collaboration between customers and developers have a real need. In this paper we describe a requirements management tool, AgileTool, which effectively supports customer collaboration in agile web application development projects. Requirements can be attached directly into web pages under development by navigating the pages with a browser. AgileTool is a communication platform that improves product quality by facilitating requirements consistency, traceability, and testability.
 
@@ -16,17 +16,17 @@ Abstract. Active user involvement and customer collaboration are essential yet h
 
 ### 13.10.2008 AKVA boat seminar
 
-Matias Muhonen had a talk at the AKVA boat seminar organized by HETKY ry. The slides are in Finnish.
+Matias Muhonen had a talk at the AKVA boat seminar organized by [HETKY ry](http://www.hetky.fi/). The [slides](http://www.slideshare.net/matiasmuh/akva-agiletool-final) are in Finnish.
 
 ### 21.4.2008 MINE workshop, Kaunas, Lithuania
 
-Mike Arvela and Matias Muhonen from Ambientia were at the MINE conference in Lithuania presenting AgileTool.
+Mike Arvela and Matias Muhonen from Ambientia were at the MINE conference in Lithuania [presenting AgileTool](http://www.slideshare.net/matiasmuh/mine-workshop-agiletool-lithuania-2008-final).
 
 ## Theses
 
 ### 30.6.2010 University of Tampere, M.Sc. thesis
 
-Lightweight requirements engineering in agile web development projects.
+[Lightweight requirements engineering in agile web development projects](http://tutkielmat.uta.fi/tutkielma.php?id=20805)
 
 Mike Arvela
 
